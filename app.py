@@ -22,7 +22,7 @@ from rembg import new_session, remove  # noqa: E402
 
 import awiidev_kit as kit  # noqa: E402
 
-SOURCE_URL = "https://github.com/AwiiDev/awiidev-detourage"
+SOURCE_URL = "https://github.com/AwiiDev/Detourage"
 MAX_SIDE = 3000
 MODELS = {"Rapide": "u2netp", "Précise": "isnet-general-use"}
 BACKGROUNDS = ["Transparent", "Blanc", "Noir", "Couleur au choix"]
