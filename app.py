@@ -115,7 +115,7 @@ def toggle_color(bg):
 
 
 with gr.Blocks(title="Détourage photo — AwiiDev") as demo:
-    gr.HTML(kit.header(), elem_classes="aw-html")
+    gr.HTML(kit.header("Détourage photo"), elem_classes="aw-html")
     gr.HTML(
         elem_classes="aw-html",
         value=kit.hero(
@@ -128,23 +128,21 @@ with gr.Blocks(title="Détourage photo — AwiiDev") as demo:
         )
     )
 
-    with gr.Row(equal_height=False):
-        with gr.Column(scale=1, min_width=260):
-            quality = gr.Radio(list(MODELS), value="Précise", label=i18n("quality"))
-            bg = gr.Radio(BACKGROUNDS, value="Transparent", label=i18n("bg"))
-            color = gr.ColorPicker(value="#F3EEE4", label=i18n("color"), visible=False)
-            fine = gr.Checkbox(value=False, label=i18n("fine"))
-        with gr.Column(scale=3):
-            with gr.Tabs():
-                with gr.Tab(i18n("tab_one")):
-                    with gr.Row():
-                        src = gr.Image(type="pil", label=i18n("in"), sources=["upload", "clipboard"], height=440)
-                        dst = gr.Image(type="pil", format="png", label=i18n("out"), height=440, interactive=False)
-                    go = gr.Button(i18n("run"), variant="primary", size="lg")
-                with gr.Tab(i18n("tab_many")):
-                    files = gr.File(file_count="multiple", file_types=["image"], label=i18n("files"))
-                    go_many = gr.Button(i18n("run_many"), variant="primary", size="lg")
-                    zip_out = gr.File(label=i18n("zip"), interactive=False)
+    with gr.Row(elem_classes="aw-toolbar"):
+        quality = gr.Radio(list(MODELS), value="Précise", label=i18n("quality"), min_width=200)
+        bg = gr.Radio(BACKGROUNDS, value="Transparent", label=i18n("bg"), scale=2, min_width=300)
+        color = gr.ColorPicker(value="#F3EEE4", label=i18n("color"), visible=False, min_width=120)
+        fine = gr.Checkbox(value=False, label=i18n("fine"), min_width=200)
+    with gr.Tabs():
+        with gr.Tab(i18n("tab_one")):
+            with gr.Row(elem_classes="aw-canvas"):
+                src = gr.Image(type="pil", label=i18n("in"), sources=["upload", "clipboard"], height=460)
+                dst = gr.Image(type="pil", format="png", label=i18n("out"), height=460, interactive=False)
+            go = gr.Button(i18n("run"), variant="primary", size="lg")
+        with gr.Tab(i18n("tab_many")):
+            files = gr.File(file_count="multiple", file_types=["image"], label=i18n("files"))
+            go_many = gr.Button(i18n("run_many"), variant="primary", size="lg")
+            zip_out = gr.File(label=i18n("zip"), interactive=False)
 
     gr.HTML(kit.free_notice(SOURCE_URL), elem_classes="aw-html")
     gr.HTML(
@@ -166,4 +164,4 @@ with gr.Blocks(title="Détourage photo — AwiiDev") as demo:
 
 
 if __name__ == "__main__":
-    kit.launch(demo, i18n=i18n)
+    kit.launch(demo, skin="studio", i18n=i18n)
