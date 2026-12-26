@@ -108,7 +108,9 @@ def theme() -> gr.themes.Base:
 
 
 CSS = """
-.gradio-container { max-width: 1180px !important; margin: 0 auto !important; padding: 0 28px !important; }
+.gradio-container { width: 100% !important; max-width: min(1180px, 100vw) !important; margin: 0 auto !important; padding: 0 28px !important; box-sizing: border-box; }
+.gradio-container .column, .gradio-container .row > * { min-width: 0; }
+.aw-df { min-width: 0; max-width: 100%; overflow-x: auto; }
 footer { display: none !important; }
 .aw-html, .aw-html > .html-container, .aw-html .prose { padding: 0 !important; }
 html[dir="rtl"] .gradio-container, .aw-ar { font-family: "IBM Plex Sans Arabic", "Bricolage Grotesque", sans-serif; }
@@ -172,7 +174,8 @@ def header() -> str:
 
 
 def hero(kicker: str, title: str, text: str, text_ar: str = "", pill: str = "free") -> str:
-    label = "100 % gratuit" if pill == "free" else "Version complète sur devis"
+    label = {"free": "100 % gratuit", "pro": "Version complète sur devis", "full": "Version complète"}.get(pill, "")
+    pill = "free" if pill == "free" else "pro"
     ar = f'<p class="aw-ar" dir="rtl" lang="ar">{html.escape(text_ar)}</p>' if text_ar else ""
     return (
         '<section class="aw-hero">'
