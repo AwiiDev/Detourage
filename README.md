@@ -1,5 +1,5 @@
 ---
-title: Détourage photo — AwiiDev
+title: Background Remover — AwiiDev
 emoji: 🖼️
 colorFrom: purple
 colorTo: gray
@@ -8,47 +8,47 @@ sdk_version: 6.34.0
 app_file: app.py
 pinned: false
 license: other
-short_description: Retirez le fond de vos photos en un clic. Gratuit.
+short_description: Remove the background from your photos in one click. Free.
 ---
 
-# Détourage photo — AwiiDev
+# Background Remover — AwiiDev
 
-Retirez le fond de vos photos (produits, portraits, logos) en un clic : une photo ou un lot de 30.
+Remove the background from your photos (products, portraits, logos) in one click, one photo or a batch of 30.
 
-![Détourage d'un portrait, fond transparent](screenshots/01-detourage.webp)
+![A portrait with its background removed](screenshots/01-detourage.webp)
 
-| Fond noir | Version mobile (arabe, mode sombre) |
+| Black background | Mobile (Arabic, dark mode) |
 |---|---|
-| ![Fond noir](screenshots/02-fond-noir.webp) | ![Mobile](screenshots/04-mobile.webp) |
+| ![Black background](screenshots/02-fond-noir.webp) | ![Mobile](screenshots/04-mobile.webp) |
 
-- Deux qualités : **Rapide** et **Précise**.
-- Fond transparent, blanc, noir ou couleur au choix.
-- Option « bords fins » pour les cheveux et la fourrure.
-- Interface en français et en arabe (selon la langue du navigateur).
+- Two quality levels: **Fast** and **Precise**.
+- Transparent, white, black or any custom background colour.
+- A "fine edges" option for hair and fur.
+- Interface in French and Arabic, following your browser language.
 
-## Outil 100 % gratuit — non revendable
+## 100% free, not for resale
 
-Vous pouvez l'utiliser librement, pour vos photos personnelles ou professionnelles.
-Il est interdit de le revendre, ou de le proposer payant sous un autre nom.
+You can use it freely for personal or professional photos.
+You may not resell it, or offer it as a paid product under another name.
 
-## Lancer sur votre PC
+## Run it on your computer
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate        # Windows  (Linux/Mac : source .venv/bin/activate)
+.venv\Scripts\activate        # Windows  (Linux/macOS: source .venv/bin/activate)
 pip install -r requirements.txt
 python app.py
 ```
 
-Ouvrez ensuite http://127.0.0.1:7860. Au premier détourage, le modèle se télécharge
-une seule fois : environ 5 Mo pour « Rapide », 170 Mo pour « Précise ».
+Then open http://127.0.0.1:7860. The model downloads once, the first time you remove a background:
+about 5 MB for Fast and 170 MB for Precise.
 
 ## Licences
 
-Construit sur [rembg](https://github.com/danielgatis/rembg) (MIT) et les modèles U²-Net et IS-Net (Apache 2.0).
-Le détail est dans le dossier [LICENSES](LICENSES/README.md). La couche AwiiDev (interface, thème, textes) suit [LICENSE.md](LICENSE.md) : usage gratuit, revente interdite.
+Built on [rembg](https://github.com/danielgatis/rembg) (MIT) and the U²-Net and IS-Net models (Apache 2.0).
+Details are in the [LICENSES](LICENSES/README.md) folder. The AwiiDev layer (interface, theme, texts) follows [LICENSE.md](LICENSE.md): free to use, resale forbidden.
 
-Photo de démonstration : portrait officiel de Grace Hopper, US Navy, domaine public.
+Demo photo: official portrait of Grace Hopper, US Navy, public domain.
 
 ## Contact
 

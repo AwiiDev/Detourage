@@ -1,16 +1,16 @@
-# Licence AwiiDev — Détourage photo
+# AwiiDev Licence — Background Remover
 
-© 2026 AwiiDev. Cette licence couvre la couche AwiiDev : l'interface, le thème, les textes et le fichier `awiidev_kit.py`.
+© 2026 AwiiDev. This licence covers the AwiiDev layer: the interface, the theme, the texts and the `awiidev_kit.py` file.
 
-1. **Usage libre et gratuit.** Vous pouvez utiliser l'outil pour vos photos, à titre personnel ou professionnel.
-2. **Revente interdite.** Il est interdit de vendre l'outil, de le louer, ou de le proposer payant, y compris sous un autre nom ou un autre logo.
-3. **Pas de rebrand.** Il est interdit de retirer ou de remplacer le nom AwiiDev et les mentions « gratuit / non revendable ».
+1. **Free to use.** You may use the tool for your photos, for personal or professional purposes.
+2. **No resale.** You may not sell, rent or offer the tool as a paid product, including under another name or logo.
+3. **No rebranding.** You may not remove or replace the AwiiDev name or the "free / not for resale" notices.
 
-Les projets open source sur lesquels l'outil est construit gardent leur propre licence. Voir le dossier [LICENSES](LICENSES/README.md) :
+The open-source projects the tool is built on keep their own licences. See the [LICENSES](LICENSES/README.md) folder:
 
-- rembg : MIT ;
-- U²-Net, IS-Net et Gradio : Apache 2.0.
+- rembg: MIT;
+- U²-Net, IS-Net and Gradio: Apache 2.0.
 
-Cette licence ne restreint pas ces parties.
+This licence does not restrict those parts.
 
-L'outil est fourni tel quel, sans garantie.
+The tool is provided as is, without warranty.
